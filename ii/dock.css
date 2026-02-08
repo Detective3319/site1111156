@@ -1,0 +1,42 @@
+.Dock1{
+    color: rgb(255, 255, 255);
+}
+
+body {
+    margin: 0;
+    background-image:url("Fon2.png");
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+    }
+
+.NH{
+    color: darkcyan;
+    margin:100 ;
+    block-size: 2vh ;
+    width: 10vh;
+    font-size: 15px;
+}
+
+header{
+    background-image:url("Fon1.png") ;
+    color: cornflowerblue;
+    padding: 2px;
+    width:198.30vh ;
+    height: 10vh;
+   border-bottom: 5px solid #000000;
+   
+}
+
+.tr22{
+    width: 500px;
+    color: rgb(255, 255, 255);
+}
+
+.but1{
+    background-color: aliceblue;
+    color: #000000;
+    border-radius: 10px;
+    border-color: #000000;
+}
+

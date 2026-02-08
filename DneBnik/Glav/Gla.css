@@ -1,0 +1,80 @@
+body {
+  font-family: sans-serif;
+  margin: 0;
+}
+
+/* Шапка */
+header {
+  background-color: #75925a;
+  padding: 27px;
+}
+
+/* Контейнер для кнопок авторизации */
+.auth-buttons {
+  float: right;
+}
+
+/* Кнопки - базовый стиль */
+.btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Основная кнопка – синий цвет*/
+.btn-primary {
+  background-color: #007bff;
+  color: white;
+}
+
+/* Второстепенная кнопка - серый цвет */
+.btn-secondary {
+  background-color: #6c757d;
+  color: white;
+}
+
+/* Основная секция страницы */
+.hero {
+  text-align: center;
+  padding: 50px;
+}
+
+/* Особенности дневника */
+.features {
+  display: flex;
+  justify-content: space-around;
+}
+
+.feature {
+  text-align: center;
+  padding: 20px;
+  width: 30%;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+/* Подвал */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: black;
+}
+
+.de{
+    width:43vh ;
+}
+
+
+.logo{
+  color: black;
+  font-size: 3.5vh ;
+}
+
+.log{
+  width:330px ;
+  position: absolute;
+  margin-left: -5vh;
+  margin-top: -13.6vh;
+  height: 260px;
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="GSF.css">
+    <title>Госуслуги</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Оформить кредит</h1>
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="username">Имя:</label>
+                <input type="text" id="username" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Номер карточки:</label>
+                <input type="password" id="password" required>
+                <label for="quantity">Сколько</label><input type="number" id="quantity" name="quantity" placeholder="Enter a number" max="1000000000" step="1">
+                <label for="phone-number">Номер телефона:</label>
+                <input type="tel" id="phone-number" name="phone-number" placeholder="+7-000-000-00-00" size="20" class="input2" autocomplete>
+               <label for="my-datetime">Дата и Время:</label>
+               <input type="datetime-local" id="my-datetime" name="my-datetime" class="input2">
+            <table>
+                <tr>
+                    <td><label for="my-checkbox">Я уверенн со своим выбором</label></td>
+                    <td><input type="checkbox" id="my-checkbox" name="my-checkbox" value="10" class="input3"></td>
+                </tr>
+            </table>
+                
+            </div>
+            <button type="submit">Оформить</button>
+        </form>
+        <div id="message"></div>
+    </div>
+    <script src="script.js"></script>
+
+   
+
+
+
+
+
+
+
+
+
+</body>
+</html>

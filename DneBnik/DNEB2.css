@@ -1,0 +1,51 @@
+.mini-menu {
+  position: relative; /* Для позиционирования выпадающего блока */
+  display: inline-block; /* Или flex, если нужно контролировать выравнивание */
+  
+}
+
+.mini-menu-toggle {
+ 
+  cursor: pointer;
+  color:rgb(0, 0, 0);
+  margin-left: 5vh;
+
+}
+
+.mini-menu-items {
+  list-style: none; 
+  padding: 0;
+  margin: 0;
+  position: absolute;
+  
+  top: 100%; /* Размещает меню под кнопкой */
+  right: 0;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* Тень */
+  display: none; /* Скрываем по умолчанию */
+  z-index: 10; /* Чтобы перекрывало другие элементы */
+  min-width: 150px; /* Минимальная ширина */
+      background-color: rgb(255, 255, 255);
+  border-color: greenyellow;
+  border-radius: 10px;
+  cursor: pointer;
+   
+}
+
+.mini-menu:hover .mini-menu-items,
+.mini-menu.active .mini-menu-items { /* Добавляем класс .active с помощью js*/
+  display: block; /* Показываем при наведении или при добалении класса .active */
+}
+
+.mini-menu-items li a {
+  display: block;
+  padding: 10px 15px;
+  text-decoration: none;
+  color: #333;
+}
+
+.mini-menu-items li a:hover {
+  background-color: #f0f0f0;
+}
+
+
+

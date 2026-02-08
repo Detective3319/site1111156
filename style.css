@@ -1,0 +1,156 @@
+.Gagage{
+    color: rgb(105, 17, 17);
+}
+
+td {
+    width: 500px;
+}
+
+.D{
+    color:rgb(156, 104, 26)
+}
+.Or{
+    color:rgb(194, 0, 0)
+}
+.Ct{
+    color:white
+}
+
+.B{
+    color:black
+}
+
+.K{
+    color:rgb(136, 136, 136)
+}
+.I{
+    color:rgb(196, 196, 196)
+}
+.G{
+    color:gold
+}
+.A{
+    color:darkturquoise
+}
+.N{
+    color:rgb(110, 68, 126)
+}
+.Qa{
+    color:cornflowerblue
+}
+
+.et-slide {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: aqua;
+  height: 100vh;
+  position: relative;
+  color: #FFF;
+  text-align: center;
+  padding: 0 2em;
+
+ 
+}
+
+.et-slide2 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(0, 0, 0);
+  height: 100vh;
+  position: relative;
+  color: #FFF;
+  text-align: center;
+  padding: 0 2em;
+
+ 
+}
+.za{
+    background-color: green;
+}
+.ze{
+    background-color: rgb(255, 255, 255);
+}
+
+.table1{
+    background-color: black;
+}
+
+.table3{
+    background-color: black;
+}
+
+.table2{
+color: #FFF;
+}
+
+.table4{
+    background-color:rgb(109, 109, 250)
+}
+
+.table5{
+    color:black
+}
+
+.test{
+    color:rgb(109, 109, 250)
+}
+
+--------------------------
+.H{
+    color:rgb(243, 68, 68)
+}
+
+.Ha{
+    color:rgb(146, 37, 37)
+}
+.He{
+    color:rgb(1, 99, 1)
+}
+
+.Hy{
+    color:rgb(101, 206, 206)
+}
+
+.Hu{
+    color:rgb(33, 33, 167)
+}
+
+.Wh{
+    color:white
+}
+
+.Hi{
+    color:orange
+}
+
+.Hq{
+    color:rgb(76, 146, 179)
+}
+
+.Ht{
+    color:rgb(39, 136, 112)
+}
+
+.Hw{
+    color:rgb(255, 252, 103)
+}
+
+.Hh{
+    color:rgb(197, 121, 121)
+}
+
+.Hg{
+    color:rgb(116, 168, 168)
+}
+
+.Hf{
+    color:rgb(253, 220, 29)
+}
+
+.Hd{
+    color:rgb(238, 204, 165)
+}

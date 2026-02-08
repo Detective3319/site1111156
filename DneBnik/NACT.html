@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Настройки Дневника</title>
+    <link rel="stylesheet" href="NACT.css"> <!-- Подключаем CSS -->
+</head>
+<body>
+    <header>
+    <h1>Настройки Электронного Дневника</h1>
+    <img src="Лого1.png" class="log">
+    <img src="Glav/prof.png" class="sync-image">
+        <h2 class="Ma">Мария Викторовна</h2>
+       <div class="mini-menu">
+  <a><img src="Glav/tg.png" width="100px" height="100px`" class="mini-menu-toggle"></a>
+  <ul class="mini-menu-items">
+    <li><a href="DNEB.html">Предметы 📚</a></li>
+    <li><a href="STAT.html">Статистика 📊</a></li>
+    <li><a href="KAB.html">Личный Каб 🔒</a></li>
+    <li><a href="Glav/Gla.html">Выход</a></li>
+  </ul>
+</div>
+</header>
+    <div class="container">
+        <section class="settings-group">
+            <h2>Уведомления</h2>
+            <label><input type="checkbox" id="homework-notify">Домашнее задание</label>
+            <label><input type="checkbox" id="grades-notify">Оценки</label>
+        </section>
+
+        <section class="settings-group">
+            <h2>Внешний вид</h2>
+            <label for="theme-select">Тема:</label>
+            <select id="theme-select" class="styled-section">
+                <option value="light">Светлая</option>
+                <option value="dark">Темная</option>
+            </select>
+        </section>
+
+        <button onclick="changeLanguage('ru')" class="but">Русский</button>
+      
+        <button onclick="changeLanguage('en')" class="but">English</button>
+         <br><br>
+        <button id="save-button">Сохранить</button>
+    </div>
+
+    <script src="NACT.js"></script> <!-- Подключаем JavaScript -->
+</body>
+</html>

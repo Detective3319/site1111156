@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет</title>
+    <link rel="stylesheet" href="KAB.css">
+</head>
+<body>
+<header>
+    <h1>Личный кабинет</h1>
+    <img src="Лого1.png" class="log">
+       <div class="mini-menu">
+  <a><img src="Glav/tg.png" width="100px" height="100px`" class="mini-menu-toggle"></a>
+  <ul class="mini-menu-items">
+    <li><a href="DNEB.html">Предметы 📚</a></li>
+    <li><a href="STAT.html">Статистика 📊</a></li>
+    <li><a href="NACT.html">Настройки 📋</a></li>
+    <li><a href="Glav/Gla.html">Выход</a></li>
+  </ul>
+</div>
+</header>
+    <div class="content">
+        
+        <h2>Здесь вы можете управлять своим аккаунтом.</h2>
+        <h3>Ваши данные</h3>
+        <p>Имя:Марина Викторовна</p>
+        <p>Email:marinaviktor@gmail.com</p>
+        <p>Пароль:*****</p>
+        <p>Номер телефона:+7893617****</p>
+        <p>------------------------------------------------------------------------</p>
+        <p class="Gaf">Ваш Аватар:</p>
+<img id="izo1" src="Glav/prof.png" alt="Исходное изображение" class="sync-image">
+        <br><br><br><br><br><br><br><br><br><br><br><br>
+        
+ 
+<div id="output11" name="output11"></div>
+<script>
+  let izo12 = localStorage.getItem("izo11");
+  let number = izo12;
+
+
+
+function base64ToBlob(base64Data, contentType = '') {
+  try {
+    // Очищаем Base64 от мусора
+    const cleaned = base64Data
+      .replace(/[^A-Za-z0-9+/=]/g, '')  // Удаляем недопустимые символы
+      .replace(/\s+/g, '');           // Удаляем пробелы/переносы
+
+
+    const byteChars = atob(cleaned);
+    const byteNumbers = new Array(byteChars.length);
+    for (let i = 0; i < byteChars.length; i++) {
+      byteNumbers[i] = byteChars.charCodeAt(i);
+    }
+    return new Blob([new Uint8Array(byteNumbers)], { type: contentType });
+  } catch (e) {
+    throw new Error('Ошибка преобразования Base64 в Blob: ' + e.message);
+  }
+}
+
+function decodeDataUrl(dataUrl) {
+  dataUrl = dataUrl.trim();
+  
+  const match = dataUrl.match(/^data:(image\/[^;]+);base64,([A-Za-z0-9+/=].*)$/);
+  
+  if (!match) {
+    throw new Error('Неверный формат data:URL. Ожидаемый шаблон: data:image/...;base64,...');
+  }
+
+  const [, contentType, base64] = match;
+  const blob = base64ToBlob(base64, contentType);
+  return {
+    blob,
+    url: URL.createObjectURL(blob),
+    contentType
+  };
+}
+
+// Пример использования
+try {
+  const dataUrl = localStorage.getItem('izo11');
+  const { url } = decodeDataUrl(dataUrl);
+  
+  const img = document.createElement('        img');
+  img.src = url;
+  document.body.appendChild(img);
+} catch (e) {
+  alert('Ошибка: ' + e.message);
+}
+
+
+</script>
+
+
+  <button id="uploadButton" class="Gef">Сменить Аватар</button>
+  <input type="file" id="fileInput" style="display: none;" accept="image/*"> <!--  accept="image/*" позволяет выбирать только изображения -->
+  
+
+ 
+
+
+
+
+
+
+
+    </div>
+</div>
+<script src="KAB.js"></script>
+    </body>
+    </html>

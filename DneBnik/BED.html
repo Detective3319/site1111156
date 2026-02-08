@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <link rel="stylesheet" href="BED.css">
+<title>Электронный дневник</title>
+</head>
+<body>
+  <header>
+        <h1 class="mo">Мой Дневник</h1>
+        <img src="Glav/prof.png" class="sync-image">
+        <h2 class="Ma">Мария Викторовна</h2>
+        <div class="mini-menu">
+  <a><img src="Glav/tg.png" width="100px" height="100px`" class="mini-menu-toggle"></a>
+  <ul class="mini-menu-items">
+    <li><a href="KAB.html">Личный Каб 🔒</a></li>
+    <li><a href="STAT.html">Статистика 📊</a></li>
+    <li><a href="#">Настройки 📋</a></li>
+    <li><a href="Glav/Gla.html">Выход</a></li>
+  </ul>
+</div>
+    </header>
+
+<center><h2>Электронный дневник</h2></center>
+
+<table id="gradeTable">
+  <tr>
+    <th>И.Ф.</th> <th>1числ.</th> <th>2числ.</th> <th>3числ.</th> <th>4числ.</th> <th>5числ.</th> <th>6числ.</th> <th>7числ.</th> <th>8числ.</th> <th>9числ.</th> <th>10числ.</th> 
+  </tr>
+  <tr>
+    <th>Кристина Шашкина</th>
+    <td><input type="number" data-student="1" data-subject="Математика" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="2" data-subject="Математика" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="3" data-subject="Математика" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="4" data-subject="Математика" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="5" data-subject="Математика" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="6" data-subject="Математика" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="7" data-subject="Математика" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="8" data-subject="Математика" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="9" data-subject="Математика" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="10" data-subject="Математика" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+  </tr>
+  <tr>
+    <th>Дмитрий Богоутдинов</th>
+    <td><input type="number" data-student="1" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="2" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="3" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="4" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="5" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="6" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="7" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="8" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="9" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="10" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+  </tr>
+  <tr>
+    <th>Александр Керитский</th>
+    <td><input type="number" data-student="1" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="2" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="3" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="4" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="5" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="6" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="7" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="8" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="9" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="10" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+  </tr>
+  <tr>
+    <th>Иван Равутин</th>
+   <td><input type="number" data-student="1" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="2" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="3" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="4" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="5" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="6" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="7" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="8" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="9" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="10" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+  </tr>
+<tr>
+    <th>Анастасия Германова</th>
+   <td><input type="number" data-student="1" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="2" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="3" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="4" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="5" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="6" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="7" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="8" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="9" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="10" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+  </tr>
+  <tr>
+    <th>Лера Якутина</th>
+   <td><input type="number" data-student="1" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="2" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="3" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="4" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="5" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="6" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="7" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="8" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="9" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+    <td><input type="number" data-student="10" data-subject="Русский язык" onkeydown="validateInput(event)" id="display" readonly placeholder="."></td>
+  </tr>
+  
+</table>
+
+<script src="BED.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
+
+            

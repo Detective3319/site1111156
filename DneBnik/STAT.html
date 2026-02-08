@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Статистика оценок ученика</title>
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        input[type="number"] {
+            width: 50px;
+            margin-right: 10px;
+        }
+        button {
+            margin-top: 10px;
+        }
+        #gradesList {
+            margin-top: 20px;
+        }
+    </style>
+    <link rel="stylesheet" href="STAT.css">
+</head>
+<body>
+    <header>
+    <h1>Статистика оценок ученика</h1>
+    <img src="Лого1.png" class="log">
+    <img src="Glav/prof.png" class="sync-image">
+        <h2 class="Ma">Мария Викторовна</h2>
+       <div class="mini-menu">
+  <a><img src="Glav/tg.png" width="100px" height="100px`" class="mini-menu-toggle"></a>
+  <ul class="mini-menu-items">
+    <li><a href="DNEB.html">Предметы 📚</a></li>
+    <li><a href="KAB.html">Личный Каб 🔒</a></li>
+    <li><a href="NACT.html">Настройки 📋</a></li>
+    <li><a href="Glav/Gla.html">Выход</a></li>
+  </ul>
+</div>
+</header>
+<div class="container"> 
+<h1>Статистика</h1>
+<label for="gradeInput">Введите оценку (2-5):</label>
+<input type="number" id="gradeInput" min="2" max="5" onkeydown="validateInput(event)">
+<button onclick="addGrade()">Добавить оценку</button>
+
+<h2>Оценки:</h2>
+<ul id="gradesList"></ul>
+
+<h3>Средняя оценка: <span id="averageGrade">N/A</span></h3>
+</div>
+<script>
+    const grades = [];
+
+    function validateInput(event) {
+        const validChars = ['2', '3', '4', '5'];
+        if (!validChars.includes(event.key) && event.key !== 'Backspace') {
+            event.preventDefault();
+        }
+    }
+
+    function addGrade() {
+        const gradeInput = document.getElementById('gradeInput');
+        const grade = gradeInput.value;
+
+        if (grade >= 2 && grade <= 5) {
+            grades.push(Number(grade));
+            gradeInput.value = ''; // Очищаем поле ввода  
+            displayGrades();
+            updateAverage();
+        } else {
+            alert('Пожалуйста, введите корректную оценку (2-5)');
+        }
+    }
+
+    function displayGrades() {
+        const gradesList = document.getElementById('gradesList');
+        gradesList.innerHTML = ''; // Очищаем список перед обновлением
+
+        grades.forEach((grade) => {
+            const li = document.createElement('li');
+            li.textContent = grade;
+            gradesList.appendChild(li);
+        });
+    }
+
+    function updateAverage() {
+        const averageGrade = document.getElementById('averageGrade');
+        if (grades.length === 0) {
+            averageGrade.textContent = 'N/A';
+        } else {
+            const sum = grades.reduce((acc, curr) => acc + curr, 0);
+            const average = (sum / grades.length).toFixed(2);
+            averageGrade.textContent = average;
+        }
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+body {
+  font-family: sans-serif;
+  margin: 0;
+}
+
+header {
+  background-color: #f0f0f0;
+  padding: 20px;
+  text-align: center;
+}
+
+.game-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding: 20px;
+}
+
+.game {
+  width: 200px;
+  margin: 10px;
+  text-align: center;
+}
+
+.game img {
+  width: 100%;
+}
+
+
+.s{
+    color: rgb(252, 91, 91);
+}
+
+.se{
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 20px;
+    background-color: #000000;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}

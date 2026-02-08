@@ -1,0 +1,18 @@
+.k{
+    background-color: rgb(46, 46, 46);
+    
+}
+
+
+.table123{
+
+
+
+}
+ table {
+        border: 1px solid black; /* Рамка вокруг таблицы */
+        border-collapse: collapse; /* Отображать только одинарные линии */
+      }
+      th, td {
+        border: 1px solid black; /* Граница вокруг ячеек */
+      }
